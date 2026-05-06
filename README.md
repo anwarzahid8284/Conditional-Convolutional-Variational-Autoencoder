@@ -129,15 +129,3 @@ MNIST dataset:
 * Rezende and Mohamed (2015), Variational Inference
 
 ---
-
-## Author
-
-Anwar Zahid
-Department of Data Science
-National University of Computer and Emerging Sciences
-
----
-
-## License
-
-This project is for academic and research purposes.
